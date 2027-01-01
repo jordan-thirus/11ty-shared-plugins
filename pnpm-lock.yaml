@@ -13,7 +13,7 @@ importers:
         version: 9.9.0(postcss@8.5.32)
       htmlnano:
         specifier: ^3.6.1
-        version: 3.6.1(cssnano@9.9.0(postcss@8.5.32))(postcss@8.5.32)(svgo@4.1.0)
+        version: 3.8.0(cssnano@9.9.0(postcss@8.5.32))(postcss@8.5.32)(svgo@4.1.0)
       luxon:
         specifier: ^3.7.2
         version: 3.7.2
@@ -225,8 +225,8 @@ packages:
     resolution: {integrity: sha512-V0hjH4dGPh9Ao5p0MoRY6BVqtwCjhz6vI5LT8AJ55H+4g9/4vbHx1I54fS0XuclLhDHArPQCiMjDxjaL8fPxhw==}
     engines: {node: '>=0.12'}
 
-  entities@8.1.0:
-    resolution: {integrity: sha512-kxL7msIffSuh9aaFAMD7rxAIuTRMAHMeBtgHW2yUdWw732ZNh4MehkF2gdjvtdmikkaIP9bFDDJOPlsvm7avrA==}
+  entities@9.0.0:
+    resolution: {integrity: sha512-oJFNDJg3kTPwAD1cNn2+WmUq4wFoo09npc3Ydf1D7ED4smRiWrsKnaLxykrTWgyGEcusc87P5dxlAleol9kpkg==}
     engines: {node: '>=20.19.0'}
 
   env-paths@2.2.1:
@@ -246,13 +246,13 @@ packages:
       picomatch:
         optional: true
 
-  htmlnano@3.6.1:
-    resolution: {integrity: sha512-BYPyIO1bcfSOIGqPH0fOSR+Vs8tBJUcOjnsfrPUkVthSueF1kIrtSE7CvksqKAjqAgPc+fMZ80jaexnfxnGpbw==}
+  htmlnano@3.8.0:
+    resolution: {integrity: sha512-a8SYmtKjwDIfB/t77Jo/iOVyOufUNvjQ9Hx1+4U4EqQGyW5tNOn+wyePHXVHXhcSMaIaizedrXZhfcklJIRFmw==}
     hasBin: true
     peerDependencies:
       cssnano: ^7.0.0 || ^8.0.0 || ^9.0.0
       postcss: ^8.3.11
-      purgecss: ^8.0.0
+      purgecss: ^8.0.0 || ^9.0.0
       relateurl: ^0.2.7
       srcset: ^5.0.1
       svgo: ^4.0.0
@@ -278,6 +278,9 @@ packages:
 
   htmlparser2@7.2.0:
     resolution: {integrity: sha512-H7MImA4MS6cw7nbyURtLPO1Tms7C5H602LRETv95z1MxO/7CP7rDVROehUYeYBUYEON94NXXDEPmZuq+hX4sog==}
+
+  htmlparser2@9.1.0:
+    resolution: {integrity: sha512-5zfg6mHUoaer/97TxnGpxmbR7zJtPwIYFMZ/H5ucTlPZhKvtum05yiPK3Mgai3a0DyVxv7qYqoweaEd2nrYQzQ==}
 
   immutable@5.1.9:
     resolution: {integrity: sha512-m8nVez3rwrgmWxtLMt1ZYXB2Lv7OKYn/disyxAlSDYAlKSlFoPPfIAmAM/M5xqL4m4C/wAPw7S2/CNaUii1Hxg==}
@@ -322,6 +325,9 @@ packages:
   nth-check@2.1.1:
     resolution: {integrity: sha512-lqjrjmaOoAnWfMmBPL+XNnynZh2+swxiX3WUE0s4yEHI6m+AwrK2UZOimIRl3X/4QctVqS8AiZjFqyOGrMXb/w==}
 
+  parse5@8.1.1:
+    resolution: {integrity: sha512-EcR/6WDcU7b2N3vQSxKALCk9lXGtUMQxXio008OEMBE0kavu/7JLfBEeFPzi43nMqVDSbEn3QCK+BMCc9zO//w==}
+
   picocolors@1.1.1:
     resolution: {integrity: sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA==}
 
@@ -342,6 +348,10 @@ packages:
   posthtml-parser@0.11.0:
     resolution: {integrity: sha512-QecJtfLekJbWVo/dMAA+OSwY79wpRmbqS5TeXvXSX+f0c6pW4/SE6inzZ2qkU7oAMCPqIDkZDvd/bQsSFUnKyw==}
     engines: {node: '>=12'}
+
+  posthtml-parser@0.12.1:
+    resolution: {integrity: sha512-rYFmsDLfYm+4Ts2Oh4DCDSZPtdC1BLnRXAobypVzX9alj28KGl65dIFtgDY9zB57D0TC4Qxqrawuq/2et1P0GA==}
+    engines: {node: '>=16'}
 
   posthtml-render@3.0.0:
     resolution: {integrity: sha512-z+16RoxK3fUPgwaIgH9NGnK1HKY9XIDpydky5eQGgAFVXTCSezalv9U2jQuNV+Z9qV1fDWNzldcw4eK0SSbqKA==}
@@ -541,7 +551,6 @@ snapshots:
       domelementtype: 2.3.0
       domhandler: 5.0.3
       entities: 4.5.0
-    optional: true
 
   domelementtype@2.3.0: {}
 
@@ -552,7 +561,6 @@ snapshots:
   domhandler@5.0.3:
     dependencies:
       domelementtype: 2.3.0
-    optional: true
 
   domutils@2.8.0:
     dependencies:
@@ -565,7 +573,6 @@ snapshots:
       dom-serializer: 2.0.0
       domelementtype: 2.3.0
       domhandler: 5.0.3
-    optional: true
 
   electron-to-chromium@1.5.467: {}
 
@@ -573,10 +580,9 @@ snapshots:
 
   entities@3.0.1: {}
 
-  entities@4.5.0:
-    optional: true
+  entities@4.5.0: {}
 
-  entities@8.1.0: {}
+  entities@9.0.0: {}
 
   env-paths@2.2.1: {}
 
@@ -586,13 +592,16 @@ snapshots:
     optionalDependencies:
       picomatch: 4.0.7
 
-  htmlnano@3.6.1(cssnano@9.9.0(postcss@8.5.32))(postcss@8.5.32)(svgo@4.1.0):
+  htmlnano@3.8.0(cssnano@9.9.0(postcss@8.5.32))(postcss@8.5.32)(svgo@4.1.0):
     dependencies:
+      '@csstools/css-tokenizer': 4.0.2
       '@types/relateurl': 0.2.33
       commander: 15.0.0
       cosmiconfig: 10.0.1
-      entities: 8.1.0
+      entities: 9.0.0
+      parse5: 8.1.1
       posthtml: 0.16.7
+      posthtml-parser: 0.12.1
       tinyglobby: 0.2.17
     optionalDependencies:
       cssnano: 9.9.0(postcss@8.5.32)
@@ -605,6 +614,13 @@ snapshots:
       domhandler: 4.3.1
       domutils: 2.8.0
       entities: 3.0.1
+
+  htmlparser2@9.1.0:
+    dependencies:
+      domelementtype: 2.3.0
+      domhandler: 5.0.3
+      domutils: 3.2.2
+      entities: 4.5.0
 
   immutable@5.1.9: {}
 
@@ -642,6 +658,10 @@ snapshots:
       boolbase: 1.0.0
     optional: true
 
+  parse5@8.1.1:
+    dependencies:
+      entities: 9.0.0
+
   picocolors@1.1.1: {}
 
   picomatch@4.0.7: {}
@@ -660,6 +680,10 @@ snapshots:
   posthtml-parser@0.11.0:
     dependencies:
       htmlparser2: 7.2.0
+
+  posthtml-parser@0.12.1:
+    dependencies:
+      htmlparser2: 9.1.0
 
   posthtml-render@3.0.0:
     dependencies:
